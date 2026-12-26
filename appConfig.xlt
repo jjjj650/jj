@@ -1,0 +1,24 @@
+{
+	"appName": "root 神器",
+	"appPackageName": "top.webcat.xapp992037",
+	"appVersionName": "1.0",
+	"appVersionCode": 100000,
+	"data": {		
+		"启用顶栏": true,
+		"顶栏标题": "root 神器",
+		"顶栏颜色": "#ffffffff",
+		"横屏": false,
+		"显示状态栏": true,
+		"启用进度条": true,
+		"进度条颜色": "#00000000",
+		"支持打开外部应用": true,
+		"提示打开外部应用": false,
+		"启动页面": "index.html"
+	},
+	"indexPages": [
+		
+	],
+	"extraHeaders": {
+		
+	}
+}
